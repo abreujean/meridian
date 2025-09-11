@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useReducer, ReactNode } from 'react';
 import { User, AuthState, LoginCredentials, RegisterData } from '@/types/auth';
+import * as freighterApi from "@stellar/freighter-api";
 
 interface AuthContextType {
   state: AuthState;
@@ -129,11 +130,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const connectWallet = async () => {
     try {
-      // Mock wallet connection - replace with actual Stellar/Freighter integration
-      const mockAddress = 'GDRXE2BQUC3AZNPVFSCEZ76NJ3WWL25FYFK6RGZGIEKWE4SOOHSUJUJ6';
-      dispatch({ type: 'CONNECT_WALLET', payload: mockAddress });
+      const publicKey = await freighterApi.requestAccess();
+      dispatch({ type: 'CONNECT_WALLET', payload: publicKey });
     } catch (error) {
-      console.error('Failed to connect wallet:', error);
+      console.error("Failed to connect wallet:", error);
     }
   };
 

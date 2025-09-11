@@ -14,8 +14,11 @@ import {
   Trophy,
   AlertTriangle
 } from 'lucide-react';
+import { WalletConnector } from '../common/WalletConnector';
+import { useAuth } from '@/contexts/AuthContext';
 
 export function SchoolDashboard() {
+  const { state, connectWallet } = useAuth();
   // Mock data - replace with actual API calls
   const schoolData = {
     name: 'Escola Comunitária Esperança',
@@ -76,34 +79,61 @@ export function SchoolDashboard() {
         </div>
       </div>
 
-      {/* Eligibility Score */}
-      <Card className="impact-card">
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2">
-            <Trophy className="h-5 w-5 text-accent" />
-            Score de Elegibilidade
-          </CardTitle>
-          <CardDescription>
-            Seu desempenho atual e áreas de melhoria
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <div className="flex items-center gap-6">
-            <div className="flex-1">
-              <div className="flex items-center justify-between mb-2">
-                <span className="text-2xl font-bold text-accent">{schoolData.eligibilityScore}/100</span>
-                <Badge variant={schoolData.eligibilityScore >= 80 ? 'default' : schoolData.eligibilityScore >= 60 ? 'secondary' : 'destructive'}>
-                  {schoolData.eligibilityScore >= 80 ? 'Excelente' : schoolData.eligibilityScore >= 60 ? 'Bom' : 'Precisa Melhorar'}
-                </Badge>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        {/* Eligibility Score */}
+        <Card className="impact-card">
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Trophy className="h-5 w-5 text-accent" />
+              Score de Elegibilidade
+            </CardTitle>
+            <CardDescription>
+              Seu desempenho atual e áreas de melhoria
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <div className="flex items-center gap-6">
+              <div className="flex-1">
+                <div className="flex items-center justify-between mb-2">
+                  <span className="text-2xl font-bold text-accent">{schoolData.eligibilityScore}/100</span>
+                  <Badge variant={schoolData.eligibilityScore >= 80 ? 'default' : schoolData.eligibilityScore >= 60 ? 'secondary' : 'destructive'}>
+                    {schoolData.eligibilityScore >= 80 ? 'Excelente' : schoolData.eligibilityScore >= 60 ? 'Bom' : 'Precisa Melhorar'}
+                  </Badge>
+                </div>
+                <Progress value={schoolData.eligibilityScore} className="h-3" />
+                <p className="text-sm text-muted-foreground mt-2">
+                  +5 pontos em relação ao mês anterior
+                </p>
               </div>
-              <Progress value={schoolData.eligibilityScore} className="h-3" />
-              <p className="text-sm text-muted-foreground mt-2">
-                +5 pontos em relação ao mês anterior
-              </p>
             </div>
-          </div>
-        </CardContent>
-      </Card>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2">
+              <Users className="h-5 w-5 text-primary" />
+              Conectar Carteira
+            </CardTitle>
+            <CardDescription>
+              Conecte sua carteira para gerenciar os fundos da escola.
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            {state.user?.walletAddress ? (
+              <div>
+                <p className="text-sm font-medium">Carteira Conectada:</p>
+                <p className="text-xs text-muted-foreground break-all">{typeof state.user.walletAddress === 'object' ? (state.user.walletAddress as any).address : state.user.walletAddress}</p>
+              </div>
+            ) : (
+              <Button onClick={connectWallet} className="w-full">
+                <Users className="mr-2 h-4 w-4" />
+                Conectar Carteira
+              </Button>
+            )}
+          </CardContent>
+        </Card>
+      </div>
 
       {/* Key Metrics */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">

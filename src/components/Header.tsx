@@ -49,11 +49,13 @@ export function Header() {
           <Button
             variant={isWalletConnected ? "secondary" : "outline"}
             size="sm"
-            onClick={connectWallet}
-            className="hidden sm:flex"
+            onClick={isWalletConnected ? undefined : connectWallet}
+            className="hidden sm:flex cursor-pointer"
           >
             <Wallet className="h-4 w-4 mr-2" />
-            {isWalletConnected ? 'Conectada' : 'Conectar Carteira'}
+            {isWalletConnected 
+              ? `${(typeof state.user.walletAddress === 'string' ? state.user.walletAddress : (state.user.walletAddress as any).address).substring(0, 4)}...${(typeof state.user.walletAddress === 'string' ? state.user.walletAddress : (state.user.walletAddress as any).address).substring((typeof state.user.walletAddress === 'string' ? state.user.walletAddress : (state.user.walletAddress as any).address).length - 4)}`
+              : 'Conectar Carteira'}
           </Button>
 
           {/* Notifications */}
