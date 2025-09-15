@@ -1,31 +1,51 @@
-# Welcome to EduChain – HackMeridian 2025  📚
+# Welcome to EduChain – HackMeridian 2025 📚
 
-### ✨ Transparency that transforms giving    
+### ✨ Transparency that transforms giving  
+### ✨ Transparência que transforma doações  
 
 ---
 
-## 1. Project Description
+## 1. Project Description (Full Version)
 
+### 🇬🇧 English
 **EduChain** is a platform built on the **Stellar blockchain** that brings **trust and compliance to donations**.  
 
-Today, billions in donations and social programs circulate without clarity.  
+Today, billions in donations and social programs circulate without clarity:  
 - Donors don’t know if the money truly arrives.  
 - Institutions lose credibility because they cannot easily prove how funds were used.  
-- Society loses trust, limiting the potential for real social impact.  
+- Society loses trust, reducing the potential for real social impact.  
 
 **EduChain leverages Stellar as a trust infrastructure**:  
-- Donors contribute in **XLM, reais, dollars or other currencies** (via Stellar Anchors).  
+- Donors contribute in **XLM, reais, dollars, or other currencies** (via Stellar Anchors).  
 - Funds go into a **validated thematic wallet** (e.g., Education, Health, Sustainability).  
 - A **Soroban smart contract** automatically **splits the donation** among approved institutions.  
-- Each institution receives a **digital receipt**, showing the gross amount, Stellar gas fee, EduChain’s compliance fee, and the net value received.  
-- Every transfer is **logged on Stellar, auditable in real time**.  
+- Each institution receives a **digital receipt**, showing the gross amount, Stellar gas fee, EduChain’s compliance fee, and net value received.  
+- Every transfer is **logged on Stellar and auditable in real time**.  
 
-Our **first use case** is **Education**, with schools validated and connected to the **UN SDG 4 (Quality Education)**. Future wallets will expand to NGOs, startups, and global projects linked to other SDGs.  
+Our **first use case** is **Education**, with validated schools connected to **UN SDG 4 (Quality Education)**. Future wallets will expand to NGOs, startups, and social projects linked to other SDGs.  
+
+---
+
+### 🇧🇷 Português
+**EduChain** é uma plataforma construída na **blockchain Stellar** que traz **confiança e compliance para doações**.  
+
+Hoje, bilhões em doações e programas sociais circulam sem clareza:  
+- Doadores não sabem se o dinheiro realmente chega ao destino.  
+- Instituições perdem credibilidade por não conseguirem comprovar facilmente o uso dos recursos.  
+- A sociedade perde confiança, o que reduz o potencial de impacto social.  
+
+**O EduChain usa a Stellar como infraestrutura de confiança**:  
+- Doadores contribuem em **XLM, reais, dólares ou outras moedas** (via Stellar Anchors).  
+- Os fundos entram em uma **carteira temática validada** (ex.: Educação, Saúde, Sustentabilidade).  
+- Um **smart contract Soroban** realiza automaticamente o **split da doação** entre as instituições aprovadas.  
+- Cada instituição recebe um **recibo digital**, mostrando o valor bruto, o gas fee da Stellar, a taxa de compliance do EduChain e o valor líquido recebido.  
+- Todas as transações são **registradas na Stellar e auditáveis em tempo real**.  
+
+Nosso **primeiro caso de uso** é a **Educação**, com escolas validadas e conectadas ao **ODS 4 (Educação de Qualidade)**. Futuramente, criaremos carteiras temáticas para ONGs, startups e projetos sociais ligados a outros ODS.  
 
 ---
 
 ## 2. Technologies Used
-
 - **Stellar SDK**  
 - **Soroban Smart Contracts**  
 - **Freighter Wallet**  
@@ -35,7 +55,6 @@ Our **first use case** is **Education**, with schools validated and connected to
 ---
 
 ## 3. AI Tools and LLMs
-
 - **Lovable** – for rapid frontend prototyping  
 - **ChatGPT / Claude / Cursor AI** – for ideation, documentation, and workflow design  
 - **V0** – optional design assistance  
@@ -43,37 +62,52 @@ Our **first use case** is **Education**, with schools validated and connected to
 ---
 
 ## 4. Demo Webpage
-
 🔗 [Live Demo (Lovable)](https://lovable.dev/projects/19e6f293-5c67-4aa4-a51d-91e287082987)
 
 ---
 
 ## 5. Demo Video
-
 🎥 *(to be added)* – 3 min video walkthrough with narration in English.
 
 ---
 
 ## 6. Code Repository
-
 🔗 [EduChain GitHub Repo](https://github.com/crof-rj/educhain-bloom)
 
 ---
 
 ## 7. Pitch Deck
-
 📑 *(to be added – 4 slides using the official template)*  
 
 ---
-
+### 🇬🇧 English
 ## 🚀 Impact
-
 EduChain demonstrates how the **composability of Stellar** — Soroban + Anchors + wallets + public auditability — can solve the **trust gap in donations**.  
 
 Starting with Education, EduChain ensures that resources reach real schools in need, linked to **UN SDG 4**.  
 But the platform is designed to **scale globally**, enabling transparency in donations to NGOs, startups, and social projects connected to any **Sustainable Development Goal (SDG)**.  
 
-**EduChain: compliance and transparency that turn every donation into real impact.**
+**EduChain: compliance and transparency that turn every donation into real impact.**  
+
+### 🇧🇷 Português
+## 🚀 Impacto  
+
+O **EduChain** demonstra como a composabilidade da **Stellar** — **Soroban + Anchors + wallets + auditoria pública** — pode fechar a lacuna de confiança nas doações.  
+
+Começando pela **Educação**, o EduChain garante que os recursos cheguem a escolas reais que precisam, conectadas ao **ODS 4 (Educação de Qualidade)**.  
+Mas a plataforma foi projetada para **escalar globalmente**, permitindo transparência em doações para **ONGs, startups e projetos sociais** ligados a **qualquer Objetivo de Desenvolvimento Sustentável (ODS)**.  
+
+✨ **EduChain: compliance e transparência que transformam cada doação em impacto real.**
+
+---
+
+# 📌 Short Version for Submission
+
+### 🇬🇧 English
+**EduChain** is a platform on the Stellar blockchain that brings trust and compliance to donations. Donors contribute in XLM or fiat via Anchors into **validated thematic wallets** (e.g., Education, Health). A **Soroban smart contract** automatically splits funds among approved institutions, deducting only Stellar gas fees and a symbolic compliance fee. Each institution receives a **transparent digital receipt**, and every transaction is public and auditable in real time. The first use case is **Education**, linked to **UN SDG 4**, with future expansion to NGOs, startups, and other impact areas.  
+
+### 🇧🇷 Português
+**EduChain** é uma plataforma na blockchain Stellar que traz confiança e compliance para doações. Doadores contribuem em XLM ou moedas fiduciárias via Anchors em **carteiras temáticas validadas** (ex.: Educação, Saúde). Um **smart contract Soroban** divide automaticamente os recursos entre as instituições aprovadas, descontando apenas o gas fee da Stellar e uma taxa simbólica de compliance. Cada instituição recebe um **recibo digital transparente**, e todas as transações são públicas e auditáveis em tempo real. O primeiro caso de uso é a **Educação**, ligada ao **ODS 4 da ONU**, com futura expansão para ONGs, startups e outras áreas de impacto.  
 
 ---
 
@@ -167,6 +201,27 @@ Contém:
 - Descontos (gas fee + taxa EduChain).  
 - Valor líquido recebido.  
 
+  ## 📌 Fluxo da Doação (EduChain)
+
+```ascii
+💸 Doador (empresa ou pessoa física)
+       |
+       v
+[ Carteira Temática EduChain ] (ex.: Educação / Saúde / Sustentabilidade)
+       |
+       v
+| Smart Contract (Soroban) |
+       |-- Valida instituições
+       |-- Divide valores (split)
+       |-- Aplica regras
+       |
+       +-----------------------------+
+       |                             |
+       v                             v
+ [ Escola A ]   [ Escola B ]   [ ONG / Startup ]
+   Recebe:       Recebe:        Recebe:
+   (Bruto – gas – taxa EduChain)
+```
 ---
 
 ## 📌 Onde sai o percentual da EduChain?
@@ -179,83 +234,7 @@ O **smart contract** já programa o split para:
 Ou seja:  
 - O doador não paga nada “a mais”.  
 - A instituição recebe já com o desconto discriminado.  
-- O recibo mostra tudo → **sem pegadinhas**.  
-
-
-# Bem-vindo ao EduChain – HackMeridian 2025 📚
-
-### ✨ Transparência que transforma doações   
-
-## 1. Descrição do Projeto
-
-**EduChain** é uma plataforma construída na **blockchain Stellar** que traz **confiança e compliance para doações**.  
-
-Hoje, bilhões em doações e programas sociais circulam sem clareza:  
-- Doadores não sabem se o dinheiro realmente chega ao destino.  
-- Instituições perdem credibilidade por não conseguirem comprovar facilmente o uso dos recursos.  
-- A sociedade perde confiança, o que reduz o potencial de impacto social.  
-
-**O EduChain usa a Stellar como infraestrutura de confiança**:  
-- Doadores contribuem em **XLM, reais, dólares ou outras moedas** (via Stellar Anchors).  
-- Os fundos entram em uma **carteira temática validada** (ex.: Educação, Saúde, Sustentabilidade).  
-- Um **smart contract Soroban** realiza automaticamente o **split da doação** entre as instituições aprovadas.  
-- Cada instituição recebe um **recibo digital**, mostrando o valor bruto, o gas fee da Stellar, a taxa de compliance do EduChain e o valor líquido recebido.  
-- Todas as transações são **registradas na Stellar e auditáveis em tempo real**.  
-
-Nosso **primeiro caso de uso** é a **Educação**, com escolas validadas e conectadas ao **ODS 4 (Educação de Qualidade)**. Futuramente, criaremos carteiras temáticas para ONGs, startups e projetos sociais ligados a outros ODS.  
-
----
-
-## 2. Tecnologias Utilizadas
-
-- **Stellar SDK**  
-- **Smart Contracts Soroban**  
-- **Freighter Wallet**  
-- **Stellar Anchors** (conversão de XLM ↔ moedas fiduciárias)  
-- **React + TypeScript + Tailwind (frontend via Lovable)**  
-
----
-
-## 3. Ferramentas de IA
-
-- **Lovable** – para prototipagem rápida de frontend  
-- **ChatGPT / Claude / Cursor AI** – para ideação, documentação e design de fluxos  
-- **V0** – assistência opcional de design  
-
----
-
-## 4. Página Demo
-
-🔗 [Live Demo (Lovable)](https://lovable.dev/projects/19e6f293-5c67-4aa4-a51d-91e287082987)
-
----
-
-## 5. Vídeo Demo
-
-🎥 *(a ser adicionado)* – vídeo de até 3 min com walkthrough narrado em inglês.  
-
----
-
-## 6. Repositório de Código
-
-🔗 [EduChain GitHub Repo](https://github.com/crof-rj/educhain-bloom)
-
----
-
-## 7. Pitch Deck
-
-📑 *(a ser adicionado – 4 slides seguindo o template oficial)*  
-
----
-
-## 🚀 Impacto
-
-O EduChain demonstra como a **composabilidade da Stellar** — Soroban + Anchors + wallets + auditoria pública — pode resolver o **gap de confiança nas doações**.  
-
-Começando pela Educação, o EduChain garante que recursos cheguem a escolas reais em necessidade, vinculados ao **ODS 4**.  
-Mas a plataforma foi projetada para **escalar globalmente**, garantindo transparência em doações para ONGs, startups e projetos sociais conectados a qualquer **Objetivo de Desenvolvimento Sustentável (ODS)**.  
-
-**EduChain: compliance e transparência que transformam cada doação em impacto real.**
+- O recibo mostra tudo → **sem pegadinhas**.
 
 ---
 ##**🎤 Pitch – EduChain (3 min)**
