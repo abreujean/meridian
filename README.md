@@ -1,7 +1,6 @@
 # Welcome to EduChain – HackMeridian 2025 📚
 
 ### ✨ Transparency that transforms giving  
-### ✨ Transparência que transforma doações  
 
 ---
 
@@ -19,7 +18,7 @@ Today, billions in donations and social programs circulate without clarity:
 - Donors contribute in **XLM, reais, dollars, or other currencies** (via Stellar Anchors).  
 - Funds go into a **validated thematic wallet** (e.g., Education, Health, Sustainability).  
 - A **Soroban smart contract** automatically **splits the donation** among approved institutions.  
-- Each institution receives a **digital receipt**, showing the gross amount, Stellar gas fee, EduChain’s compliance fee, and net value received.  
+- Each donation generates a digital receipt, and for tax purposes, a consolidated receipt is issued showing the gross amount, the Stellar gas fee, the EduChain compliance fee, the net amount received, and the beneficiary institutions — which may be one or several, depending on the configured split.
 - Every transfer is **logged on Stellar and auditable in real time**.  
 
 Our **first use case** is **Education**, with validated schools connected to **UN SDG 4 (Quality Education)**. Future wallets will expand to NGOs, startups, and social projects linked to other SDGs.  
@@ -38,7 +37,7 @@ Hoje, bilhões em doações e programas sociais circulam sem clareza:
 - Doadores contribuem em **XLM, reais, dólares ou outras moedas** (via Stellar Anchors).  
 - Os fundos entram em uma **carteira temática validada** (ex.: Educação, Saúde, Sustentabilidade).  
 - Um **smart contract Soroban** realiza automaticamente o **split da doação** entre as instituições aprovadas.  
-- Cada instituição recebe um **recibo digital**, mostrando o valor bruto, o gas fee da Stellar, a taxa de compliance do EduChain e o valor líquido recebido.  
+- Cada doação gera um recibo digital, e, para fins fiscais, um recibo consolidado é emitido mostrando o valor bruto, o gas fee da Stellar, a taxa de compliance do EduChain, o valor líquido recebido e as instituições beneficiadas, que podem ser uma ou várias, dependendo do split configurado.  
 - Todas as transações são **registradas na Stellar e auditáveis em tempo real**.  
 
 Nosso **primeiro caso de uso** é a **Educação**, com escolas validadas e conectadas ao **ODS 4 (Educação de Qualidade)**. Futuramente, criaremos carteiras temáticas para ONGs, startups e projetos sociais ligados a outros ODS.  
@@ -191,17 +190,18 @@ EduChain: transparency that transforms donations into real impact.”
 - Valor doado bruto (ex.: R$ 1.000).  
 - Gas fee Stellar (ex.: R$ 0,01).  
 - Taxa EduChain (percentual simbólico) (ex.: 1% = R$ 10).  
-- Valor líquido recebido pela instituição (R$ 989,99).  
+- Valor líquido total distribuído às instituições (R$ 989,99).  
 
-**4. Recibo digital**  
+**4. Recibo digital e fiscal**  
 Contém:  
 - Dados do doador (opcional: nome/ID de wallet).  
 - Dados da EduChain (como carteira receptora).  
-- Dados da instituição beneficiária.  
+- **Lista das instituições beneficiárias e valores recebidos.**  
 - Descontos (gas fee + taxa EduChain).  
-- Valor líquido recebido.  
+- Valor líquido recebido por cada instituição.  
 
-  ## 📌 Fluxo da Doação (EduChain)
+
+## 📌 Fluxo da Doação (EduChain)
 
 ```ascii
 💸 Doador (empresa ou pessoa física)
@@ -219,9 +219,12 @@ Contém:
        |                             |
        v                             v
  [ Escola A ]   [ Escola B ]   [ ONG / Startup ]
-   Recebe:       Recebe:        Recebe:
-   (Bruto – gas – taxa EduChain)
+ Valor líquido: Valor líquido: Valor líquido:
+ (Bruto – gas – taxa EduChain)
 ```
+
+📑 Após o split, é emitido o recibo consolidado com a lista das instituições beneficiadas e os valores recebidos.
+
 ---
 
 ## 📌 Onde sai o percentual da EduChain?
@@ -235,6 +238,48 @@ Ou seja:
 - O doador não paga nada “a mais”.  
 - A instituição recebe já com o desconto discriminado.  
 - O recibo mostra tudo → **sem pegadinhas**.
+
+---
+
+## 📌 Recibo Fiscal Padronizado (Proposta)
+
+### Exemplo de Recibo Fiscal Digital – EduChain
+
+📌 Recibo ID: EDC-2025-000123  
+🔗 Hash Blockchain: a8b3c9d1f0... (link Explorer)  
+📅 Data/Hora UTC: 2025-09-15 14:32:05  
+
+👤 **Doador:** Wallet GAD9...XYZ | Nome (opcional)  
+
+🏛 **Instituições beneficiárias:**  
+- Escola São José – CNPJ 12.345.678/0001-99 → R$ 500,00  
+- Escola Esperança – CNPJ 98.765.432/0001-11 → R$ 489,99  
+
+💸 **Resumo financeiro:**  
+- Valor bruto: R$ 1.000,00  
+- Gas fee Stellar: R$ 0,01  
+- Taxa EduChain (1%): R$ 10,00  
+- Valor líquido total distribuído: R$ 989,99  
+
+📝 **Observação legal:**  
+“Este recibo comprova a transferência e distribuição de valores via blockchain Stellar. Sua validade fiscal depende da legislação vigente no país do doador.”  
+
+---
+
+## 📌 Nossa Proposta (Resumindo)
+
+1. **No ato da doação** → comprovante digital provisório (hash + valor + carteira temática).  
+2. **No split (execução do smart contract)** → registro detalhado na blockchain com beneficiários.  
+3. **No fechamento do ano fiscal** → recibo consolidado com lista de instituições e valores recebidos.  
+
+---
+
+## 📊 Vantagens dessa Abordagem
+
+- ✅ Não muda o backend → o time continua com o fluxo atual.  
+- ✅ Dashboard simples para o doador → acompanhamento em tempo real.  
+- ✅ Recibo fiscal consolidado → garante conformidade legal.  
+- ✅ Transparência total → instituições e valores listados, sem pegadinhas.  
 
 ---
 ##**🎤 Pitch – EduChain (3 min)**
