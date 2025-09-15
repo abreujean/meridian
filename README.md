@@ -1,73 +1,72 @@
-# Welcome to your Lovable project
+# Welcome to EduChain – HackMeridian 2025  📚
+ 
+### ✨ Transparency that transforms education  
 
-## Project info
+---
 
-**URL**: https://lovable.dev/projects/19e6f293-5c67-4aa4-a51d-91e287082987
+## 1. Project Description
 
-## How can I edit this code?
+Brazil invests more than **R$200 billion (≈ USD 40 billion) per year in education**, and the **National School Feeding Program (PNAE)** alone allocates **R$5.5 billion annually**, serving ~**40 million students across 150,000 schools**.  
 
-There are several ways of editing your application.
+Yet, recent audits by the **Federal Court of Accounts (TCU)** show critical control gaps:  
+- Financial monitoring is still largely **manual**.  
+- Only a **tiny sample** of the 300,000+ accounts is verified monthly.  
+- Transfers are sometimes made **without beneficiary identification**.  
 
-**Use Lovable**
+This generates **lack of trust** and limits both public oversight and private donors who want to contribute but lack confidence in impact delivery.  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/19e6f293-5c67-4aa4-a51d-91e287082987) and start prompting.
+**EduChain leverages Stellar** as a **trust infrastructure**:  
+- Donors send contributions in **XLM or Pix** (converted via Stellar Anchors).  
+- A partner foundation receives funds in its **wallet**.  
+- Schools receive distributions via **Soroban smart contracts**, conditioned on objective criteria (e.g., enrollment, attendance).  
+- Every transfer is logged on Stellar, **auditable in real time**.  
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 2. Technologies Used
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- **Stellar SDK**  
+- **Soroban Smart Contracts**  
+- **Freighter Wallet**  
+- **Stellar Anchors** (currency conversion XLM ↔ BRL)  
+- **React + TypeScript + Tailwind (frontend via Lovable)**  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 3. AI Tools and LLMs
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- **Lovable** – for rapid frontend prototyping  
+- **ChatGPT / Claude / Cursor AI** – for ideation, documentation, and workflow design  
+- **V0** – optional design assistance  
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 4. Demo Webpage
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+🔗 [Live Demo (Lovable)](https://lovable.dev/projects/19e6f293-5c67-4aa4-a51d-91e287082987)
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 5. Demo Video
 
-**Use GitHub Codespaces**
+🎥 *(to be added)* – 3 min video walkthrough with narration in English.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 6. Code Repository
 
-This project is built with:
+🔗 [EduChain GitHub Repo](https://github.com/crof-rj/educhain-bloom)
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 7. Pitch Deck
 
-Simply open [Lovable](https://lovable.dev/projects/19e6f293-5c67-4aa4-a51d-91e287082987) and click on Share -> Publish.
+📑 *(to be added – 4 slides using the official template)*  
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 🚀 Impact
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+EduChain demonstrates how the **composability of Stellar** — Soroban + Anchors + wallets + public auditability — can solve a **real social impact problem**.  
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+While it starts in Brazil, where transparency in school funding is a pressing issue, it has the potential to **scale globally** to any region where **trust in education funding** is a structural challenge.
