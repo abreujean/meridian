@@ -99,14 +99,15 @@ Mas a plataforma foi projetada para **escalar globalmente**, permitindo transpar
 ✨ **EduChain: compliance e transparência que transformam cada doação em impacto real.**
 
 ---
+### 📌 Project Short Description (≤255 chars)
 
-# 📌 Short Version for Submission
-
-### 🇬🇧 English
-**EduChain** is a platform on the Stellar blockchain that brings trust and compliance to donations. Donors contribute in XLM or fiat via Anchors into **validated thematic wallets** (e.g., Education, Health). A **Soroban smart contract** automatically splits funds among approved institutions, deducting only Stellar gas fees and a symbolic compliance fee. Each institution receives a **transparent digital receipt**, and every transaction is public and auditable in real time. The first use case is **Education**, linked to **UN SDG 4**, with future expansion to NGOs, startups, and other impact areas.  
+EduChain uses Stellar blockchain to bring trust and compliance to donations. Funds in XLM or fiat via Anchors go to thematic wallets, split by Soroban smart contracts. Each institution gets an auditable digital receipt in real time.
+ 
 
 ### 🇧🇷 Português
-**EduChain** é uma plataforma na blockchain Stellar que traz confiança e compliance para doações. Doadores contribuem em XLM ou moedas fiduciárias via Anchors em **carteiras temáticas validadas** (ex.: Educação, Saúde). Um **smart contract Soroban** divide automaticamente os recursos entre as instituições aprovadas, descontando apenas o gas fee da Stellar e uma taxa simbólica de compliance. Cada instituição recebe um **recibo digital transparente**, e todas as transações são públicas e auditáveis em tempo real. O primeiro caso de uso é a **Educação**, ligada ao **ODS 4 da ONU**, com futura expansão para ONGs, startups e outras áreas de impacto.  
+### 📌 Descrição Curta do Projeto (≤255 caracteres)
+
+O EduChain usa a blockchain Stellar para trazer confiança e compliance às doações. Fundos em XLM ou fiat via Anchors vão para carteiras temáticas, divididos por smart contracts Soroban. Cada instituição recebe recibo digital auditável em tempo real.
 
 ---
 
